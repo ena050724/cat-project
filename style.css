@@ -1,0 +1,182 @@
+body {
+margin: 0;
+font-family: Bitcount Grid Single;
+background: #ff9d2d;
+overflow: hidden;
+}
+
+.screen {
+height: 100vh;
+text-align: center;
+padding-top: 40px;
+position: relative;
+}
+
+h1 {
+font-size: 42px;
+margin-bottom: 10px;
+}
+
+#statusText {
+font-size: 18px;
+margin-bottom: 16px;
+}
+
+.affection-box {
+width: 360px;
+margin: 0 auto 30px auto;
+}
+
+.affection-box p {
+margin-bottom: 8px;
+}
+
+.bar {
+width: 100%;
+height: 22px;
+border: 3px solid rgb(0, 0, 0);
+background: white;
+border-radius: 20px;
+overflow: hidden;
+}
+
+#affectionFill {
+width: 0%;
+height: 100%;
+background: rgb(255, 139, 199);
+transition: width 0.3s ease;
+}
+
+.cat-area {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 70px;
+}
+
+#catImage {
+width: 330px;
+max-height: 420px;
+object-fit: contain;
+animation: breathe 2s infinite ease-in-out;
+}
+
+.action-btn {
+padding: 18px 32px;
+font-size: 22px;
+border: 3px solid black;
+background: white;
+cursor: pointer;
+border-radius: 18px;
+}
+
+.action-btn:hover {
+transform: scale(1.08);
+}
+
+@keyframes breathe {
+0% { transform: translateY(0); }
+50% { transform: translateY(-8px); }
+100% { transform: translateY(0); }
+}
+
+.shake {
+animation: shake 0.12s infinite;
+}
+
+@keyframes shake {
+0% { transform: translate(0, 0) rotate(0deg); }
+25% { transform: translate(5px, -5px) rotate(3deg); }
+50% { transform: translate(-5px, 5px) rotate(-3deg); }
+75% { transform: translate(5px, 5px) rotate(2deg); }
+100% { transform: translate(0, 0) rotate(0deg); }
+}
+
+#keyboardSmash {
+position: fixed;
+top: 20%;
+left: 8%;
+right: 8%;
+font-size: 38px;
+font-family: Bitcount Grid Single;
+color: rgb(14, 14, 14);
+word-break: break-all;
+pointer-events: none;
+z-index: 20;
+}
+
+.block-screen {
+position: fixed;
+inset: 0;
+background: rgba(255, 230, 250, 0.8);
+z-index: 15;
+}
+
+.vomit {
+position: fixed;
+width: 70px;
+height: 400px;
+background: linear-gradient(#a4ff7a, #fffb7a, #ff8ad8);
+left: 50%;
+top: 45%;
+transform: rotate(20deg);
+border-radius: 30px;
+z-index: 12;
+animation: vomitMove 1s infinite alternate;
+}
+
+@keyframes vomitMove {
+from { height: 150px; }
+to { height: 430px; }
+}
+
+.overlay {
+position: fixed;
+inset: 0;
+background: rgba(0, 0, 0, 0.65);
+display: flex;
+align-items: center;
+justify-content: center;
+z-index: 99;
+}
+
+.fake-window {
+background: white;
+border: 4px solid black;
+padding: 30px;
+width: 420px;
+text-align: center;
+box-shadow: 12px 12px black;
+}
+
+.fake-window button {
+margin: 10px;
+padding: 12px 20px;
+font-size: 16px;
+}
+
+#petBtn, 
+#teaseBtn{
+    font-family: Bitcount Grid Single;
+}
+
+.gift-box {
+position: fixed;
+inset: 0;
+background: rgba(255, 240, 250, 0.95);
+z-index: 100;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+
+#giftGif {
+width: 520px;
+max-width: 85vw;
+border: 4px solid black;
+}
+
+.hidden {
+display: none;
+}

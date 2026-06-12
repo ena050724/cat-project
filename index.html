@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Needy Cat Interface</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<main class="screen">
+<h1>Needy Cat Interface</h1>
+<p id="statusText">The cat is watching you.</p>
+
+<div class="affection-box">
+<p>Affection: <span id="affectionNumber">0</span>/20</p>
+<div class="bar">
+<div id="affectionFill"></div>
+</div>
+</div>
+
+<section class="cat-area">
+<button id="teaseBtn" class="action-btn">tease</button>
+
+<img id="catImage" src="assets/cat-idle.png" alt="cat placeholder" />
+
+<button id="petBtn" class="action-btn">pet</button>
+</section>
+
+<div id="keyboardSmash"></div>
+</main>
+
+<div id="fakeClose" class="hidden overlay">
+<div class="fake-window">
+<h2>Are you sure you want to leave?</h2>
+<p>Your cat is currently emotionally unstable.</p>
+<button id="stayBtn">Stay</button>
+<button id="leaveBtn">Leave anyway</button>
+</div>
+</div>
+
+<div id="giftBox" class="hidden gift-box">
+<h2>The cat wants to give you a special gift.</h2>
+<img src="assets/cat-dance-cat.gif" alt="">
+</div>
+
+<audio id="meowSound" src="assets/wantapet.mp3"></audio>
+<audio id="alarmSound" src="assets/alarm.mp3"></audio>
+<audio id="purrSound" src="assets/purr.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
